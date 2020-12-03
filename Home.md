@@ -1,6 +1,6 @@
 Welcome to the Asset_Project wiki!
 
-# **Members**
+# **Members:**
 * Jovan Prodanović E5 4/2020
 * Veljko Đokić E5 6/2020
 * Katarina Prodanović E5 23/2020
