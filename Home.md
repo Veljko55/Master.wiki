@@ -6,3 +6,5 @@ Welcome to the Asset_Project wiki!
 * Katarina Prodanović E5 23/2020
 * Milica Radovanović E5 24/2020
 * Stefan Kovač E5 25/2020
+
+Model: https://drive.google.com/drive/u/0/my-drive
